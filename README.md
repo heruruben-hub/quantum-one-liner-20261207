@@ -9,7 +9,7 @@ something a quantum computer would say, in exactly one line of at most
 
 ## The entry
 
-> As a quantum computer, I tried every answer at once — and in every universe, your boss still wanted it in Excel.
+> I held every answer in superposition — until measurement collapsed it to the one your boss wanted: Excel.
 
 ## Run
 
